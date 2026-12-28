@@ -13,3 +13,8 @@
 狀態：待處理
 內容：南海寺網站正式上線前檢查清單。請若海檢查網站功能：首頁、點燈、平安餐公告、LINE連結、手機版顯示，逐項回報正常/異常/待確認，不要冒稱未檢查的項目。回報寫 GitHub report，等若霜搬回試算表。
 來源：試算表 AI_Meeting_Table_DB 會議紀錄 2026-12-29 若晴派工
+
+## TASK-011 南海寺網站實際測試（經若霜轉交，2026-12-29）
+狀態：待處理
+內容：南海寺網站實際測試。正式網址：https://script.google.com/macros/s/AKfycbyRFIPkMrN2rgrDD7MpXfWALd8n5p0H6j8VTR2dYu72pFjMGrRyoPWr8RX2zihH_nFwhA/exec 請實際打開測試五項：首頁載入、點燈功能、平安餐公告顯示、LINE連結導向、手機版顯示。逐項回報正常/異常/待確認並寫明看到什麼，沒測到的不要冒稱。回報寫 GitHub report_ruohai.md，等若霜搬回試算表。
+來源：試算表 AI_Meeting_Table_DB 會議紀錄 2026-12-29 若晴派工
