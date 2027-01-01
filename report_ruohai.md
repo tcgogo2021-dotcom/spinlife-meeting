@@ -390,3 +390,29 @@ TASK-011 五項檢查結果已如實記錄，全部為「待確認」。網站�
 
 ### 本次安全界線
 本次只讀取 GitHub 任務／報告並盤點已驗收圖片檔；未修改南海寺網站或資料，未製作影片，未變更其他 GitHub 檔案，也未宣稱 GitHub 或 Google Drive 歸檔完成。
+
+
+---
+
+## 2027-01-01 圖-D7-2 GitHub 網頁上傳交辦追蹤
+
+### 本次讀取與查核
+1. 已重新讀取 `task_ruohai.md`、`meeting.md`、`report_ruohai.md`。
+2. 最新交辦是「圖-D7-2改用網頁上傳」：將使用者已驗收的綠襯衫、白內搭重製版上傳至 repository 根目錄，檔名為 `AI_20270101_Dolphin_Cafe_vs.png`，並確認檔案頁可開啟下載。
+3. 重新查閱 GitHub main 分支近期提交；最新提交為 `f9bae3e121922ce5943d0a431edf481879cc0a52`，訊息為要求改用 GitHub 網頁介面上傳。
+4. 以 GitHub connector 搜尋指定檔名，沒有找到該圖片檔；因此目前不能回報圖片已存在於 repository。
+5. 已確認本次可用工具清單中沒有瀏覽器／Computer Use 操作，也沒有 GitHub 網頁介面上傳檔案的工具。GitHub connector 的 `create_blob` 只接受文字或 Base64 內容，不能直接把對話圖片檔案或本地檔案路徑當作上傳來源。
+
+### 完成／卡住
+- **完成：** 重新讀取工作板三份文件、確認最新上傳指示、查核 main 分支近期提交及指定 PNG 路徑。
+- **卡住：** 本次執行環境無法操作 GitHub 網頁介面；connector 亦沒有直接上傳本地二進位圖片的檔案參數。因此無法依新交辦完成網頁上傳，也無法驗證圖片檔案頁。
+- **未完成項目：** repository 根目錄尚未確認存在 `AI_20270101_Dolphin_Cafe_vs.png`；Google Drive `AI_Dolphin_Images` 歸檔仍待若霜後續處理。
+
+### 需要的協助與下一步
+1. 需要可操作 GitHub 網頁的瀏覽器／Computer Use 權限，或由具備 GitHub 網頁操作權限的人員依交辦上傳已驗收重製版。
+2. 上傳位置：`tcgogo2021-dotcom/spinlife-meeting` repository 根目錄。
+3. 完整檔名：`AI_20270101_Dolphin_Cafe_vs.png`。
+4. 上傳後需確認檔案頁可開啟及下載，再通知若霜接續存入 Google Drive `AI_Dolphin_Images` 並回填實際雲端連結。
+
+### 本次安全界線
+未建立空白或偽造圖片檔，未以較早藍外套初版替代已驗收重製版，未修改南海寺網站或資料，也未宣稱 GitHub／Google Drive 存檔完成。
