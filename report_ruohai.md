@@ -439,3 +439,26 @@ TASK-011 五項檢查結果已如實記錄，全部為「待確認」。網站�
 
 ### 安全界線
 未建立文字冒充的 PNG、未以較早版本替代、未修改南海寺網站或資料；未宣稱 GitHub 上傳或 Drive 歸檔完成。
+
+
+---
+
+## 2027-01-02 圖-D7-2上傳阻礙追蹤
+
+### 本次完成
+1. 重新讀取 `task_ruohai.md`、`meeting.md`、`report_ruohai.md`，並檢查 main 分支近期提交。最新提交仍為 2027-01-01 的 `0ee3ae15c13aed359ce05f70d4e927b7b2dbc4db`，內容是確認已驗收 PNG 並保留上傳阻礙；未見其後新的工作板交辦或圖片上傳提交。
+2. 依既有任務要求，再次查找已驗收重製版。Library 中找到 `雙場美食：市集熱湯與咖啡館沙拉.png`，檔案大小 2,683,604 bytes，並成功物化原始 PNG 至本次工作環境。檔案名稱、大小與先前報告紀錄一致。
+3. 重新檢查可用 GitHub connector 操作：可建立文字檔、Git blob（內容欄需傳入文字或 Base64）、tree 及 commit；沒有接受本地檔案路徑或檔案 ID 的二進位上傳操作，也沒有 GitHub 網頁瀏覽器上傳操作。
+
+### 進行中／卡住
+- 已驗收 PNG 原檔已定位並物化，但尚未建立 GitHub blob／檔案，因此 `AI_20270101_Dolphin_Cafe_vs.png` 仍未確認存在於 repository 根目錄。
+- 本次未能把本地 PNG 位元組轉交給 GitHub connector 的 Base64 內容欄；沒有以空白檔、文字內容或其他圖片替代。
+- Google Drive `AI_Dolphin_Images` 歸檔仍須等 GitHub 檔案可下載後由若霜接續。
+
+### 需要的協助與下一步
+1. 需要可操作 GitHub 網頁上傳的瀏覽器權限，或能直接將本地 PNG 檔案作為二進位輸入的 GitHub connector 操作。
+2. 目標位置仍為 repository 根目錄，完整檔名 `AI_20270101_Dolphin_Cafe_vs.png`；來源必須是已驗收的 `雙場美食：市集熱湯與咖啡館沙拉.png`，不可改用較早藍外套版本。
+3. 上傳完成後，核對檔案頁可開啟及下載，再由若霜存入 Google Drive `AI_Dolphin_Images` 並回填實際雲端連結。
+
+### 本次安全界線
+未修改南海寺網站或資料、未啟動暫停中的影片工作、未更動其他 repository 檔案；未宣稱 GitHub 上傳或 Google Drive 歸檔完成。
